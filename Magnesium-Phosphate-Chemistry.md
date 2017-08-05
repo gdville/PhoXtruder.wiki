@@ -1,6 +1,6 @@
 The basic chemistry reacts aqueous suspended magnesia (aka magnesium oxide, or MgO) with an acid phosphate solution to form ceramics similar to newberyite. This is an acid-base reaction: the stronger the components, the more exothermic the reaction. The rate of the reaction is controlled with the morphology of the MgO powder and the combination of phosphate compounds. 
 
-#`MgO + XH2PO4 + nH2O --> MgX(PO4)2 qH2O`
+# `MgO + XH2PO4 + nH2O --> MgX(PO4)2 qH2O`
 
 where
 * X is an acid phosphate element, typically either potassium (K) or hydrogen (H) 
