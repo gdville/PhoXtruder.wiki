@@ -45,7 +45,7 @@ SAFETY: Don't drown.
 SAFETY: Fumed silica become readily airborne and is dangerous to breathe or ingest. Also, don't eat sand. Xanthan gum is an ubiquitous food additive found in everything from salad dressing to chocolate bars. 
 
 # Putting it Together
-The working range for achieving mixing in the extruder and curing soon after deposition seems to be about 80-90% MKP. The way to read this chart is that if the P85 and MKP add up to 100g, then you need 17g of MgO, and you can read off the chart the amount of water needed (i.e. roughly 19-21%). The water is split between the MgO slurry and the MKP slurry to give them the same volume. Add emulsifiers and fillers to each slurry to achieve a paste consistency, maintaining equal volumes.
+The working range for achieving mixing in the extruder and curing soon after deposition seems to be about 80-90% MKP. The way to read this chart is that if the P85 and MKP add up to 100g, then you need 17g of MgO, and you can read off the chart the amount of water needed (i.e. roughly 19-21g). The water is split between the MgO slurry and the MKP slurry to give them the same volume. Add emulsifiers and fillers to each slurry to achieve a paste consistency, maintaining equal volumes.
 
 ![Recipe Space](https://github.com/gdville/PhoXtruder/blob/master/Images/MPC_RecipeSpace.PNG)
 
