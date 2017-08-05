@@ -1,6 +1,6 @@
 The basic chemistry reacts aqueous suspended magnesia (aka magnesium oxide, or MgO) with an acid phosphate solution to form ceramics similar to newberyite. This is an acid-base reaction: the stronger the components, the more exothermic the reaction. The rate of the reaction is controlled with the morphology of the MgO powder and the combination of phosphate compounds. 
 
-# `MgO + XH2PO4 + nH2O --> MgX(PO4)2 qH2O`
+## `MgO + XH2PO4 + nH2O --> MgX(PO4)2 qH2O`
 
 where
 * X is an acid phosphate element, typically either potassium (K) or hydrogen (H) 
@@ -16,15 +16,15 @@ MW: 40 g/mol
 SAFETY: MgO is relatively nontoxic, but as with all fine powders, one should take dust precautions. MgO is also mildly alkaline and may irritate the skin. It is FDA approved food additive used as a whitening agent and filler powder in pills.
 
 # Acid Phosphate
-The pH strength of the phosphate determines the rate of reaction.  Mainly we are looking orthophosphate (aka phosphoric acid, H3PO4) and monopotassium phosphate (aka MKP, KH2PO4).  
+The pH strength of the phosphate determines the rate of reaction.  Mainly we are looking at orthophosphate (aka phosphoric acid, H3PO4) and monopotassium phosphate (aka MKP, KH2PO4).  
 
-Phosphoric acid by itself reacts very quickly (in about 20 seconds) and generates substantial heat when combined with MgO, which vaporizes the water in the solution and prevents complete reaction of the material, leading to weak structures. Phosphoric acid typically comes in liquid form as an 85%  aqueous solution (i.e. 15% water). The notation used here for this is P85.  A pure H3PO4 solution in the above reaction equation requires at least n=2 moles of water.
+Phosphoric acid by itself reacts very quickly (in seconds) and generates substantial heat when combined with MgO, which vaporizes the water in the solution and prevents complete reaction of the material, leading to weak structures. Phosphoric acid typically comes in liquid form as an 85%  aqueous solution (i.e. 15% water). The notation used here for this is P85.  A pure H3PO4 solution in the above reaction equation requires at least n=2 moles of water.
 
 MW: 98 g/mol 
 
 SAFETY: Phosphoric acid is a pretty strong acid, so care should be taken to protect skin and eyes from splashes. However, in dilute form it is an FDA approved food additive and is an ingredient in Coca Cola. 
 
-MKP has a more measured reaction rate, setting in about 10 minutes at room temperature. It will warm up, but not to the point of boiling off the water content. MKP is often sold as a plant nutrient and comes in a coarse white powder resembling sugar. It will *sort of* dissolve in water, but likes to settle, so some kind of emulsifier or constant  agitation is required to maintain a suspension. A pure MKP solution requires at least n=6 moles of water to completely react.
+MKP has a more measured reaction rate, setting in minutes at room temperature. It will warm up, but not to the point of boiling off the water content. MKP is often sold as a plant nutrient and comes in a coarse white powder resembling sugar. It will *sort of* dissolve in water, but likes to settle, so some kind of emulsifier or constant  agitation is required to maintain a suspension. A pure MKP solution requires at least n=6 moles of water to completely react.
 
 MW: 136 g/mol
 
