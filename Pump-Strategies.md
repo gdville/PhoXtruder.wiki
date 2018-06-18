@@ -5,13 +5,17 @@ Slurry pumps are needed in 2 or 3 places. You have to move each of the slurries 
 # Pneumatic pump
 
 # Positive displacement pumps
+Positive displacement pumps make fluid move by trapping a fixed amount and displacing the trapped volume into a discharge pipe. The volume is constant through each cycle of operations, theoretically produce the same flow at a given speed (RPM) no matter what the discharge pressure or fluid viscosity.
+
 ## Progressive cavity pump (Moineau)
-The moineau pump is a controlled method of pumping slurries. While this method does not provide efficient mixing, it does pump at a constant rate (for a given speed) regardless of viscosity.
+The moineau pump is a controlled method of pumping slurries, which does not provide efficient mixing, but is gentle on slurry. 
 
-Moineau pumps are comprised primarily of a rotor and a stator. The rotor is (usually) driven eccentrically while the stator is held in place.
+Moineau pumps are comprised primarily of a rotor and a stator. The rotor is (usually) driven eccentrically while the stator is held in place. Such pumps are longitudinal.
 
-## Lobe pump
-## Gear pump
+## Lobe pump / Gear pump
+![Roots blower](https://upload.wikimedia.org/wikipedia/commons/2/20/RootsBlowerAnimation.svg)
+
+## 
 ## Screw pump
 ## Peristaltic pump
 ## Syringe pump
