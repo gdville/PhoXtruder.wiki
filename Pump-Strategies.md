@@ -13,7 +13,7 @@ The moineau pump is a controlled method of pumping slurries, which does not prov
 Moineau pumps are comprised primarily of a rotor and a stator. The rotor is (usually) driven eccentrically while the stator is held in place. Such pumps are longitudinal.
 
 ## Gear pump / Lobe pump / Screw pump
-These pumps have intermeshing teeth/lobes/vanes that force the fluid.  The screw pump is the same concept with a twist.
+These pumps have intermeshing teeth/lobes/vanes that force the fluid.  The screw pump is the same concept with a twist. Gear/lobe pumps move the pumped media tranverse to the rotor axes. Screw pumps add a longitudinal component to the flow.
 
 ![Roots blower](https://upload.wikimedia.org/wikipedia/commons/2/20/RootsBlowerAnimation.svg)
 
