@@ -1,7 +1,7 @@
 Slurry pumps are needed in 2 or 3 places. Each of the slurries must be moved to the extruder, mixed and then extruded from a nozzle.
 
 # Auger pump
-Auger pumps rely on fluid friction to "screw" the fluid in the desired direction. While they are reversible, they are also leaky.
+Auger pumps rely on fluid friction to "screw" the fluid in the desired direction. While they are reversible, they are also leaky, especially with non viscous fluids.
 
 # Centrifugal pump
 Centrifugal pumps use an impeller to "fling" water from an outlet and create suction at the inlet.  [Eddy](https://eddypump.com/) pumps implement a slight angular offset of the impeller axis to generate an inlet vortex.  Centrifugal designs are not reversible.
@@ -21,3 +21,4 @@ These pumps have intermeshing teeth/lobes/vanes that force the fluid.  The screw
 
 ## Peristaltic pump
 ## Syringe pump
+
