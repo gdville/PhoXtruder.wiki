@@ -1,4 +1,4 @@
-Slurry pumps are needed in 2 or 3 places. You have to move each of the slurries to the extruder and extrude the mix.
+Slurry pumps are needed in 2 or 3 places. Each of the slurries must be moved to the extruder, mixed and then extruded from a nozzle.
 
 # Auger pump
 Auger pumps rely on fluid friction to "screw" the fluid in the desired direction. While they are reversible, they are also leaky.
@@ -7,10 +7,10 @@ Auger pumps rely on fluid friction to "screw" the fluid in the desired direction
 Centrifugal pumps use an impeller to "fling" water from an outlet and create suction at the inlet.  [Eddy](https://eddypump.com/) pumps implement a slight angular offset of the impeller axis to generate an inlet vortex.  Centrifugal designs are not reversible.
 
 # Positive displacement pumps
-Positive displacement pumps make fluid move by trapping a fixed amount and displacing the trapped volume into a discharge pipe. The volume is constant through each cycle of operations, theoretically produce the same flow at a given speed (RPM) no matter what the discharge pressure or fluid viscosity.
+Positive displacement pumps make fluid move by trapping a fixed amount and displacing the trapped volume into a discharge pipe. The volume is constant through each cycle of operations, theoretically producing the same flow for a given speed (RPM) regardless the discharge pressure or fluid viscosity. PD pumps are generally reversible.
 
 ## Progressive cavity pump (Moineau)
-The moineau pump is a controlled method of pumping slurries, which does not provide efficient mixing, but is gentle on slurry. 
+The moineau pump is a controlled method of pumping slurries. While it does not inherently provide efficient mixing, it is gentle on slurry.
 
 Moineau pumps are comprised primarily of a rotor and a stator. The rotor is (usually) driven eccentrically while the stator is held in place. Such pumps are longitudinal.
 
