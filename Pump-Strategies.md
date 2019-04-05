@@ -2,6 +2,7 @@ Slurry pumps are needed in 2 or 3 places. Each of the slurries must be moved to 
 
 # Auger pump
 Auger pumps rely on fluid friction to "screw" the fluid in the desired direction. While they are reversible, they are also leaky, especially with non viscous fluids.
+![Recipe Space](https://github.com/gdville/PhoXtruder/blob/master/Images/AugerPump.jpg)
 
 # Centrifugal pump
 Centrifugal pumps use an impeller to "fling" water from an outlet and create suction at the inlet.  [Eddy](https://eddypump.com/) pumps implement a slight angular offset of the impeller axis to generate an inlet vortex.  Centrifugal designs are not reversible.
@@ -18,7 +19,10 @@ Moineau pumps are comprised primarily of a rotor and a stator. The rotor is (usu
 These pumps have intermeshing teeth/lobes/vanes that force the fluid.  The screw pump is the same concept with a twist. Gear/lobe pumps move the pumped media tranverse to the rotor axes. Screw pumps add a longitudinal component to the flow.
 
 ![Roots blower](https://upload.wikimedia.org/wikipedia/commons/2/20/RootsBlowerAnimation.svg)
+![Recipe Space](https://github.com/gdville/PhoXtruder/blob/master/Images/LobePump.jpg)
 
 ## Peristaltic pump
 ## Syringe pump
+
+![Recipe Space](https://github.com/gdville/PhoXtruder/blob/master/Images/SyringePump.jpg)
 
