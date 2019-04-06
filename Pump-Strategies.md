@@ -14,6 +14,7 @@ Positive displacement pumps make fluid move by trapping a fixed amount and displ
 The moineau pump is a controlled method of pumping slurries. While it does not inherently provide efficient mixing, it is gentle on slurry.
 
 Moineau pumps are comprised primarily of a rotor and a stator. The rotor is (usually) driven eccentrically while the stator is held in place. Such pumps are longitudinal.
+![Moineau](http://www2.mat.dtu.dk/people/J.Gravesen/MoineauPump/hypo3_2-animate4.gif)
 
 ## Gear pump / Lobe pump / Screw pump
 These pumps have intermeshing teeth/lobes/vanes that force the fluid.  The screw pump is the same concept with a twist. Gear/lobe pumps move the pumped media tranverse to the rotor axes. Screw pumps add a longitudinal component to the flow.
