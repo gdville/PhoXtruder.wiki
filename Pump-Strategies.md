@@ -5,7 +5,7 @@ Auger pumps rely on fluid friction to "screw" the fluid in the desired direction
 ![Recipe Space](https://github.com/gdville/PhoXtruder/blob/master/Images/AugerPump.jpg)
 
 # Centrifugal pump
-Centrifugal pumps use an impeller to "fling" water from an outlet and create suction at the inlet.  [Eddy](https://eddypump.com/) pumps implement a slight angular offset of the impeller axis to generate an inlet vortex.  Centrifugal designs are not reversible.
+Centrifugal pumps use an impeller to "fling" water from an outlet and create suction at the inlet.  [Eddy](https://eddypump.com/) pumps implement a slight angular offset of the impeller axis to generate an inlet vortex.  Centrifugal flow is **not** reversible.
 
 # Positive displacement pumps
 Positive displacement pumps make fluid move by trapping a fixed amount and displacing the trapped volume into a discharge pipe. The volume is constant through each cycle of operations, theoretically producing the same flow for a given speed (RPM) regardless the discharge pressure or fluid viscosity. PD pumps are generally reversible.
