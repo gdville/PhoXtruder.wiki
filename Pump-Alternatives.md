@@ -25,7 +25,7 @@ These pumps have intermeshing teeth/lobes/vanes that force the fluid.  The screw
 ## Peristaltic pump
 A peristaltic pump gently squeezes material through a flexible hose.
 
-## Syringe pump
+## Piston / Syringe pump
 A syringe pump uses a plunger to hydraulically push material out of a cylinder. The plunger travel must then be reversed to add more material into the cylinder (meaning extrusion must stop while reloading).  
 ![Recipe Space](https://github.com/gdville/PhoXtruder/blob/master/Images/SyringePump.jpg)
-
+A reciprocating piston pump reloads and discharges via various valve designs.
